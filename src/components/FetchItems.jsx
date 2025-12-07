@@ -14,7 +14,8 @@ const FetchItems = () => {
     const signal = controller.signal;
 
     // dispatch(fetchStatusActions.markFetchingStarted());
-    fetch("http://localhost:8080/items", { signal })
+    // http://localhost:8080/items
+    fetch("https://myntraclonebackend-e3m3.onrender.com/items", { signal })
       .then((res) => res.json())
       .then(({ items }) => {
         // dispatch(fetchStatusActions.markFetchDone());
